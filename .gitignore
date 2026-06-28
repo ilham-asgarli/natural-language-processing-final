@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Generated artifacts — reproducible from a run, not committed.
+checkpoints/
+#data/
+#results/
+#figures/
